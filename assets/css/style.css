@@ -1,0 +1,422 @@
+
+/* =====================================================
+   APLIKASI VOTING KAKANG SENDUK PONOROGO
+   Main Stylesheet
+===================================================== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7fb;
+    color: #263238;
+    line-height: 1.6;
+}
+
+/* WARNA UTAMA */
+:root {
+    --primary: #173b70;
+    --primary-dark: #0d2b55;
+    --secondary: #e9b949;
+    --success: #198754;
+    --danger: #dc3545;
+    --light: #f5f7fb;
+    --white: #ffffff;
+    --text: #263238;
+    --muted: #718096;
+    --border: #e5e9f0;
+    --shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+/* LINK */
+a {
+    text-decoration: none;
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--primary);
+    padding: 14px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: var(--white) !important;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--secondary) !important;
+}
+
+/* TOMBOL */
+.btn-primary-custom {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background: var(--primary-dark);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.btn-gold {
+    background: var(--secondary);
+    color: #252525;
+    border: none;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    background: #d5a42f;
+    color: #252525;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 450px;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        #285b99
+    );
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 650px;
+}
+
+/* JUDUL SECTION */
+.section-title {
+    color: var(--primary);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+/* KARTU */
+.card-custom {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.card-custom:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* KARTU STATISTIK */
+.stat-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary);
+}
+
+.stat-card h3 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.stat-card p {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+/* KARTU KONTESTAN */
+.candidate-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.candidate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.candidate-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.candidate-card .card-body {
+    padding: 20px;
+}
+
+.candidate-card h5 {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* FOTO DETAIL KONTESTAN */
+.candidate-detail-img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* NOMOR PESERTA */
+.badge-number {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* FORM */
+.form-control,
+.form-select {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 11px 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(23, 59, 112, 0.12);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* AUTH LOGIN DAN REGISTER */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: linear-gradient(
+        135deg,
+        #173b70,
+        #3c70aa
+    );
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    background: var(--white);
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.auth-card h2 {
+    color: var(--primary);
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+/* TABEL */
+.table-custom {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.table-custom thead {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.table-custom th,
+.table-custom td {
+    padding: 13px 15px;
+    vertical-align: middle;
+}
+
+/* KLASemen */
+.ranking-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.progress-custom {
+    height: 10px;
+    border-radius: 20px;
+    background: #e9edf3;
+    overflow: hidden;
+}
+
+.progress-custom .progress-bar {
+    background: var(--primary);
+}
+
+/* ALERT */
+.alert {
+    border-radius: 9px;
+}
+
+/* STATUS */
+.status-active {
+    background: #d1e7dd;
+    color: #0f5132;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-inactive {
+    background: #e9ecef;
+    color: #495057;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* FOOTER */
+footer {
+    background: var(--primary-dark);
+    color: var(--white);
+    padding: 30px 15px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* ADMIN */
+.admin-content {
+    padding: 30px;
+}
+
+.admin-header {
+    margin-bottom: 25px;
+}
+
+.admin-header h2 {
+    color: var(--primary);
+    font-weight: 800;
+}
+
+/* GAMBAR UPLOAD */
+.preview-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid var(--border);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 350px;
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 9px 0;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .admin-content {
+        padding: 18px;
+    }
+
+    .candidate-card img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .stat-card h3 {
+        font-size: 23px;
+    }
+
+    .table-custom th,
+    .table-custom td {
+        padding: 9px;
+        font-size: 13px;
+    }
+}
